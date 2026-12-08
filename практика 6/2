@@ -1,0 +1,20 @@
+number = int(input("номер кармана:"))
+
+if number < 0 or number > 36:
+    print("ошибка")
+elif number == 0:
+    print("зеленый")
+elif number % 2 != 0 and number <= 10:
+    print("красный")
+elif number % 2 == 0 and number <= 10:
+    print("черный")
+elif number % 2 != 0 and number <= 18:
+    print("черный")
+elif number % 2 == 0 and number <= 18:
+    print("красный")
+elif number % 2 != 0 and number <= 28:
+    print("красный")
+elif number % 2 == 0 and number <= 18:
+    print("черный")
+else:
+    print("красный")
