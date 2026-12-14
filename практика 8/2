@@ -1,0 +1,8 @@
+all = True
+
+for i in range(10):
+    x = int(input("введите 10 целых чисел:"))
+    if x % 2 != 0:
+        all = False
+
+print("YES" if all else "NO")
