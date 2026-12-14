@@ -1,0 +1,14 @@
+n = int(input("введите первое натуральное число:"))
+first = 0
+second = 0
+
+for i in range(n):
+    x = int(input("введите второе натуральное число:"))
+    if x > first:
+        second = first
+        first = x
+    elif x > second:
+        second =x
+
+print(first)
+print(second)
