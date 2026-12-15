@@ -1,0 +1,4 @@
+ves, rost = map(float, input("ведите вес и рост:").split())
+imt = ves / (rost * rost)
+
+print(f"ваш имт: {imt:.1f}")
