@@ -1,0 +1,8 @@
+procent = 0.13
+
+income = float(input("Введите годовой доход: "))
+nalog = income * procent
+
+print(f"Доход: {income:,.2f} руб.")
+print(f"Налог: {nalog:,.2f} руб.")
+print(f"На руки: {income - nalog:,.2f} руб.")
